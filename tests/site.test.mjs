@@ -31,7 +31,7 @@ test("homepage keeps the name primary and removes portrait treatment", () => {
 test("homepage contains the four research entries in the approved order", () => {
   const html = readHomepage();
   const titles = [
-    "AI4AI: Learning to Design a Model",
+    "AI4AI: Designing Better World-Model Architectures",
     "Scaling Foundation Models for Many-Body Physics",
     "Open-Ended Scientific Research Benchmark for Physics Research Agents",
     "Phase Transport and Defect Dynamics in Nonreciprocal Spin Systems",
@@ -74,7 +74,6 @@ test("public links use the real AI4AI destinations", () => {
   const html = readHomepage();
 
   assert.match(html, /https:\/\/bangzhehuang\.github\.io\/AI4AI-demo\//);
-  assert.match(html, /https:\/\/github\.com\/bangzhehuang\/AI4AI-demo/);
 });
 
 test("the CV link targets a real PDF", () => {

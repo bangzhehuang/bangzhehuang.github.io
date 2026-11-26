@@ -62,19 +62,13 @@
 
         <div class="about-copy">
           <p>
-            I am Bangzhe Huang (黄邦哲), a research intern in Prof. Ziming Liu's
-            group at the College of AI, Tsinghua University, and an
+            I am Bangzhe Huang (黄邦哲), a research intern at MetaCircle AI and
+            in Prof. Ziming Liu's group at the College of AI, Tsinghua
+            University, and an
             undergraduate in the Strong Foundation Program in Physics at Fudan
             University. I have also conducted
             research with Prof. Jing Wang at Fudan University and Prof. Zi Cai at
             Shanghai Jiao Tong University.
-          </p>
-          <p>
-            I build scientific foundation models and systems that automate model
-            design. My work spans condensed-matter foundation models and neural
-            architecture search. Recently, I have been exploring physical world models
-            and embodied intelligence, with a focus on learning representations
-            for prediction and interaction in physical environments.
           </p>
         </div>
 
@@ -91,39 +85,33 @@
         <h2 id="research-title">Selected Research</h2>
         <ol class="research-list">
           <li>
-            <article class="research-entry">
-              <a
-                class="research-preview"
-                href="https://bangzhehuang.github.io/AI4AI-demo/"
-                aria-label="Open the AI4AI interactive demo"
-              >
+            <article class="research-entry research-entry--hero">
+              <div class="research-preview">
                 <img
-                  src="assets/img/ai4ai-demo-v2.png"
-                  alt="AI4AI interface for composing and evaluating a meta-model architecture"
+                  src="assets/img/world-model-architecture-hero.jpg"
+                  alt="Three world models with only the architecture changed: SuperMimic humanoid control, 3 hours to 26.6 minutes; V-JEPA collision prediction on CLEVRER, 59% to 86%; DIAMOND video generation, FVD 13.6 to 11.1"
                 >
-              </a>
+              </div>
               <div class="research-body">
-                <h3>AI4AI: Learning to Design a Model</h3>
+                <h3>AI4AI: Designing Better World-Model Architectures</h3>
                 <p>
-                  <strong>Changing only the architecture, world models improve by 49.6% on average.</strong>
-                  I built a meta-model that designs a network architecture for a
-                  given task, and applied it to three kinds of world models: control,
-                  representation and generation. SuperMimic humanoid motion tracking
-                  matches the original 3-hour training in 26.6 minutes on a single
-                  GPU; V-JEPA collision-prediction accuracy on CLEVRER rises from
-                  59% to 86%; and DIAMOND cuts video FVD by 18.4% with fewer
-                  parameters. I also built the multi-GPU search and evaluation
-                  infrastructure that turns architecture design into a scalable
-                  experimental process.
+                  How much better can world models get by changing only the
+                  architecture? We built a meta-model that designs a network
+                  architecture for each task, and used it to redesign three world
+                  models for control, representation and generation, keeping data
+                  and training objectives fixed.
+                  <strong>SuperMimic matches its 3-hour training in 26.6 minutes
+                  on one GPU; V-JEPA's collision-prediction accuracy on CLEVRER
+                  rises from 59% to 86%; DIAMOND's FVD drops 18.4% with fewer
+                  parameters</strong>, a 49.6% improvement on average. I lead the
+                  project and built its multi-GPU search and evaluation system.
                 </p>
                 <p class="research-meta">
                   Lead researcher · MetaCircle AI · Advisor: Prof. Ziming Liu,
                   College of AI, Tsinghua University · Ongoing research
                 </p>
                 <p class="research-links">
-                  <a href="https://bangzhehuang.github.io/AI4AI-demo/">Demo</a>
-                  <span aria-hidden="true">·</span>
-                  <a href="https://github.com/bangzhehuang/AI4AI-demo">Code</a>
+                  <a href="https://bangzhehuang.github.io/AI4AI-demo/">Meta-model demo</a>
                 </p>
               </div>
             </article>
@@ -140,7 +128,7 @@
               <div class="research-body">
                 <h3>Scaling Foundation Models for Many-Body Physics</h3>
                 <p>
-                  I built and trained a Hamiltonian-conditioned foundation model
+                  We built and trained a Hamiltonian-conditioned foundation model
                   for condensed-matter physics, spanning transverse-field Ising,
                   Heisenberg, XXZ/XYZ, and Dzyaloshinskii–Moriya interactions. The
                   project combines mixture-of-architectures research with quantum
@@ -151,7 +139,7 @@
                 </p>
                 <p class="research-meta">
                   Project lead · Advisor: Prof. Jing Wang, Department of Physics,
-                  Fudan University · Preprint in preparation
+                  Fudan University · Pilot completed
                 </p>
               </div>
             </article>
@@ -198,9 +186,9 @@
                   Phase Transport and Defect Dynamics in Nonreciprocal Spin Systems
                 </h3>
                 <p>
-                  I study the microscopic mechanism behind macroscopic oscillation
+                  We study the microscopic mechanism behind macroscopic oscillation
                   in two-dimensional nonreciprocal spin systems. Using Monte Carlo
-                  simulations, I connect oscillation frequency, domain-wall density,
+                  simulations, we connect oscillation frequency, domain-wall density,
                   and effective phase-transport velocity through
                   <span class="equation-inline">ω = ρv<sub>eff</sub></span>. The
                   analysis identifies two transport regimes: a small-J regime
