@@ -73,7 +73,9 @@ test("every referenced local image exists", () => {
 test("public links use the real AI4AI destinations", () => {
   const html = readHomepage();
 
-  assert.match(html, /https:\/\/bangzhehuang\.github\.io\/AI4AI-demo\//);
+  assert.match(html, /https:\/\/metacircleai\.github\.io\/better-world-models\//);
+  assert.match(html, /https:\/\/github\.com\/MetaCircleAI\/supermimic-speedrun/);
+  assert.doesNotMatch(html, /AI4AI-demo/);
 });
 
 test("the CV link targets a real PDF", () => {
