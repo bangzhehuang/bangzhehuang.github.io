@@ -283,13 +283,8 @@ section > h2 {
   object-fit: contain;
 }
 
-.research-entry--hero {
-  grid-template-columns: minmax(0, 1fr);
-  gap: 18px;
-}
-
-.research-entry--hero .research-preview {
-  aspect-ratio: 3200 / 1110;
+.research-entry--card .research-preview {
+  aspect-ratio: 900 / 866;
 }
 
 .research-entry--text-only .research-body {
